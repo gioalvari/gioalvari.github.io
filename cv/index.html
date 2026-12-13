@@ -9,86 +9,192 @@
 @page { size: A4; margin: 8.5mm 10.5mm; }
 * { box-sizing: border-box; }
 html, body { margin: 0; padding: 0; }
-body { color: #172033; font-family: Arial, Helvetica, sans-serif; font-size: 9pt; line-height: 1.22; hyphens: none; }
-a { color: inherit; text-decoration: none; }
-h1 { margin: 0; font-size: 19.5pt; line-height: 1; letter-spacing: -.025em; }
-h2 { margin: 5.2pt 0 2.5pt; padding-bottom: 1.3pt; border-bottom: .7pt solid #1d5fd1; color: #174994; font-size: 8.5pt; line-height: 1.15; text-transform: uppercase; letter-spacing: .08em; }
-h3 { margin: 0; font-size: 8.2pt; line-height: 1.15; }
-p { margin: 1.4pt 0; }
-ul { margin: 1.5pt 0 0 12pt; padding: 0; }
-li { margin: 0 0 1.15pt; padding-left: .6pt; }
-.headline { margin-top: 1.5pt; color: #1d5fd1; font-size: 10.4pt; font-weight: 700; }
-.contact { margin: 2pt 0 3.5pt; font-size: 8pt; }
-.summary { margin-bottom: 2pt; }
-.role { display: flex; align-items: baseline; justify-content: space-between; gap: 8pt; margin-top: 2.5pt; }
-.role-meta { white-space: nowrap; color: #4f5f77; font-size: 8pt; }
-.project-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 2pt 13pt; margin-top: 1.5pt; }
-.project { break-inside: avoid; }
-.project strong { color: #174994; }
-.skills p { margin: 1.2pt 0; }
-.skills strong { color: #174994; }
-.footer { margin-top: 3pt; color: #667085; font-size: 7.5pt; text-align: right; }
+body {
+  color: #172033;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 10pt;
+  line-height: 1.30;
+  hyphens: none;
+  text-wrap: pretty;
+}
+a {
+  color: #174994;
+  text-decoration: none;
+}
+h1 {
+  margin: 0;
+  font-size: 21pt;
+  line-height: 1.05;
+  letter-spacing: -.02em;
+  color: #172033;
+}
+h2 {
+  margin: 6.2pt 0 2.6pt;
+  padding-bottom: 1.6pt;
+  border-bottom: .8pt solid #1d5fd1;
+  color: #174994;
+  font-size: 9.3pt;
+  line-height: 1.15;
+  text-transform: uppercase;
+  letter-spacing: .08em;
+}
+h3 {
+  margin: 0;
+  font-size: 10pt;
+  line-height: 1.2;
+  font-weight: normal;
+}
+p {
+  margin: 2pt 0;
+  text-wrap: pretty;
+}
+ul {
+  margin: 2pt 0 0 11.5pt;
+  padding: 0;
+}
+li {
+  margin: 0 0 1.8pt;
+  padding-left: .5pt;
+  text-wrap: pretty;
+}
+.headline {
+  margin-top: 2.2pt;
+  color: #1d5fd1;
+  font-size: 10.8pt;
+  font-weight: 700;
+  letter-spacing: -.01em;
+}
+.contact {
+  margin: 3pt 0 4.5pt;
+  font-size: 8.6pt;
+  line-height: 1.35;
+  color: #4f5f77;
+}
+.contact-line {
+  display: block;
+}
+.contact-sep {
+  display: none;
+}
+.summary {
+  margin: 3.5pt 0 1pt;
+}
+.role {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8pt;
+  margin-top: 3.6pt;
+}
+.role-main {
+  font-weight: 700;
+  color: #172033;
+}
+.role-sep {
+  color: #7d8c9e;
+  margin: 0 1pt;
+}
+.role-sub {
+  font-weight: 600;
+  color: #174994;
+}
+.role-meta {
+  white-space: nowrap;
+  color: #4f5f77;
+  font-size: 8.6pt;
+  flex-shrink: 0;
+}
+.project-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3.5pt 13pt;
+  margin-top: 2pt;
+}
+.project {
+  break-inside: avoid;
+  text-wrap: pretty;
+  margin: 0;
+}
+.project strong,
+.skills strong,
+section strong {
+  color: #174994;
+  font-weight: 700;
+}
+.skills p {
+  margin: 1.8pt 0;
+  text-wrap: pretty;
+}
+.footer {
+  margin-top: 5pt;
+  color: #667085;
+  font-size: 7.5pt;
+  text-align: right;
+}
 </style>
 </head>
 <body>
 <header>
   <h1>Giordano Alvari</h1>
-  <p class="headline">Senior AI / ML Engineer</p>
-  <p class="contact">Florence, Italy · Remote across Europe · giordano.alvari@gmail.com · linkedin.com/in/giordano-alvari-137b7b10a · github.com/gioalvari · gioalvari.github.io</p>
-  <p class="summary">Senior AI / ML Engineer with 6+ years delivering production machine-learning and LLM systems. Experience spans architecture, backend implementation, evaluation, deployment, small-team coordination and cross-country delivery. Background in computational biology and statistical modelling, with a peer-reviewed publication in <em>Genome Biology</em>.</p>
+  <p class="headline">Senior AI / ML Engineer · LLM agents, retrieval &amp; probabilistic forecasting</p>
+  <p class="contact"><span class="contact-line">Florence, Italy (remote across Europe) · <a href="mailto:giordano.alvari@gmail.com">giordano.alvari@gmail.com</a></span><span class="contact-sep"> · </span><span class="contact-line"><a href="https://www.linkedin.com/in/giordano-alvari-137b7b10a/">linkedin.com/in/giordano-alvari-137b7b10a</a> · <a href="https://github.com/gioalvari">github.com/gioalvari</a> · <a href="https://gioalvari.github.io/">gioalvari.github.io</a></span></p>
+  <p class="summary">Senior AI / ML Engineer with 6+ years taking machine-learning and LLM systems from architecture to production at Enel. Focus on tool-using agents, authorization-aware retrieval and hierarchical forecasting with calibrated uncertainty, delivered with operational and executive stakeholders in Italy and Spain. Background in computational biology and statistical modelling; co-author of a peer-reviewed paper in <em>Genome Biology</em>.</p>
 </header>
 
 <main>
   <section>
     <h2>Experience</h2>
-    <div class="role"><h3>Enel — Senior AI / ML Engineer</h3><span class="role-meta">Florence, Italy · Jun 2023–Present</span></div>
+    <div class="role"><h3><span class="role-main">Enel</span> <span class="role-sep">—</span> <span class="role-sub">Senior AI / ML Engineer</span></h3><span class="role-meta">Florence, Italy · Jun 2023–Present</span></div>
     <ul>
-      <li>Design and deliver tool-using LLM and retrieval systems integrated with operational monitoring and ticketing workflows.</li>
-      <li>Lead architecture, backend implementation, evaluation and deployment across Python services, AWS Bedrock, FastAPI and Kubernetes.</li>
-      <li>Develop hierarchical customer-base forecasts with conformal intervals and scenario simulation for planning workflows.</li>
-      <li>Coordinate technical delivery for small teams and collaborate with operational and executive stakeholders across Italy and Spain.</li>
+      <li>Own an enterprise-wide incident-management platform spanning network and infrastructure operations, and extended it to integrate the Spanish control rooms alongside Italy.</li>
+      <li>Architected its AI resolution layer: tool-using agents that follow documented runbooks and query monitoring and network systems, plus a multi-agent platform combining ticketing and operational memory; established business sign-off for model outputs with Italian and Spanish teams.</li>
+      <li>Led a customer-base forecasting programme from concept to production with a small team: hierarchical churn and disconnection forecasts, conformal intervals and price-scenario simulation.</li>
+      <li>Shipped a serverless assistant on AWS Bedrock for internal audit, combining RAG over audit documentation with Text2SQL over structured data, with per-user authorization and source citations; contributed to group AI governance standards.</li>
     </ul>
 
-    <div class="role"><h3>Enel — Machine Learning Engineer</h3><span class="role-meta">Rome, Italy · Sep 2020–Jun 2023</span></div>
+    <div class="role"><h3><span class="role-main">Enel</span> <span class="role-sep">—</span> <span class="role-sub">Machine Learning Engineer</span></h3><span class="role-meta">Rome, Italy · Sep 2020–Jun 2023</span></div>
     <ul>
-      <li>Built predictive systems on distributed customer data, owning ETL, feature engineering, training and serving.</li>
-      <li>Delivered scenario forecasting, customer segmentation, cross-selling and battery anomaly-detection models.</li>
-      <li>Contributed to MLOps standards using MLflow and Airflow.</li>
+      <li>Built churn and claim-prediction pipelines on distributed customer data with PySpark, owning ETL, feature engineering, training and serving.</li>
+      <li>Delivered scenario forecasting, customer segmentation and cross-selling models.</li>
+      <li>Developed edge-deployable anomaly detection for battery energy storage systems.</li>
+      <li>Contributed to team MLOps standards for experiment tracking and orchestration with MLflow, Airflow and Luigi.</li>
+      <li>Taught internal ML courses and won an internal ML competition, earning a job-shadowing week with the global CIO.</li>
     </ul>
 
-    <div class="role"><h3>DKFZ — Computational Biologist</h3><span class="role-meta">Heidelberg, Germany · Sep 2019–Sep 2020</span></div>
+    <div class="role"><h3><span class="role-main">DKFZ / EMBL</span> <span class="role-sep">—</span> <span class="role-sub">Computational Biologist</span></h3><span class="role-meta">Heidelberg, Germany · Sep 2019–Sep 2020</span></div>
     <ul>
-      <li>Designed a reproducible single-cell eQTL mapping pipeline in collaboration with EMBL; work published in <em>Genome Biology</em>.</li>
+      <li>Designed and benchmarked a reproducible single-cell eQTL mapping pipeline across biologically and technically distinct datasets using linear mixed models and neural embeddings; published in <em>Genome Biology</em>.</li>
     </ul>
   </section>
 
   <section>
-    <h2>Selected Projects</h2>
+    <h2>Selected Open-Source Projects</h2>
     <div class="project-grid">
-      <p class="project"><strong>GridCast</strong> — Leakage-safe probabilistic energy forecasting with public PJM load, ERA5 weather, LightGBM and conformal calibration.</p>
-      <p class="project"><strong>LocalLLM Bench</strong> — Reproducible local-inference evaluation across quality, throughput and memory with seeded load and run-level intervals.</p>
-      <p class="project"><strong>RadixForge</strong> — C++ radix-tree KV-cache orchestrator for reusable prompt prefixes through native llama.cpp APIs.</p>
-      <p class="project"><strong>Agent Memory Layer</strong> — OpenAI-compatible C++17 proxy for persistent local agent memory with llama.cpp embeddings and SQLite retrieval.</p>
+      <p class="project"><a href="https://github.com/gioalvari/gridcast"><strong>GridCast</strong></a> — Probabilistic load forecasting on public PJM and ERA5 data with leakage-safe chronological validation, LightGBM and conformal calibration, plus a versioned serving API with fallback model, load-tested admission limits and automatic canary rollback.</p>
+      <p class="project"><a href="https://github.com/gioalvari/local-llm-bench"><strong>LocalLLM Bench</strong></a> — Reproducible harness that scores local LLMs on quality, throughput and memory together, with seeded load, binary fingerprints and run-level confidence intervals.</p>
+      <p class="project"><a href="https://github.com/gioalvari/radixforge"><strong>RadixForge</strong></a> — C++ radix-tree KV-cache orchestrator sharing prompt prefixes across concurrent agents via native llama.cpp APIs: 288 ms vs 1,857 ms time to first token for 8 agents.</p>
+      <p class="project"><a href="https://github.com/gioalvari/agent-memory-layer"><strong>Agent Memory Layer</strong></a> — OpenAI-compatible C++17 proxy giving agents persistent local memory, with SQLite retrieval, llama.cpp embeddings and conformally calibrated retrieval depth; up to 11x batch-embedding throughput, 37 unit and integration tests.</p>
+      <p class="project"><a href="https://github.com/gioalvari/global-forecasting"><strong>global-forecasting</strong></a> — Python library for training one global model across many time series, with lag generation, dynamic and static features, time-series cross-validation and zero-shot forecasting.</p>
     </div>
   </section>
 
   <section class="skills">
     <h2>Skills</h2>
-    <p><strong>LLM systems:</strong> agents, RAG, tool/function calling, Text2SQL, retrieval evaluation, LangChain, LlamaIndex, AWS Bedrock, pgvector, llama.cpp.</p>
-    <p><strong>Machine learning:</strong> forecasting, conformal prediction, PyTorch, scikit-learn, XGBoost, PySpark, Nixtla, skforecast.</p>
-    <p><strong>Engineering:</strong> Python, C++, SQL, FastAPI, Pydantic, Docker, Kubernetes, AWS, MLflow, Airflow, CI/CD, MongoDB, SQLite.</p>
-    <p><strong>Delivery:</strong> technical architecture, end-to-end implementation, model evaluation, team coordination, AI governance and stakeholder communication.</p>
+    <p><strong>LLM &amp; retrieval:</strong> agents, multi-agent orchestration, tool calling, RAG, Text2SQL, retrieval evaluation, LangChain, LlamaIndex, AWS Bedrock, pgvector, llama.cpp</p>
+    <p><strong>Machine learning:</strong> hierarchical &amp; time-series forecasting, conformal prediction, PyTorch, scikit-learn, LightGBM, XGBoost, CatBoost, PySpark, Nixtla, skforecast</p>
+    <p><strong>Engineering:</strong> Python, C++, SQL, R, FastAPI, Pydantic, Docker, Kubernetes, AWS, MLflow, Airflow, CI/CD, MongoDB, SQLite</p>
+    <p><strong>Practice:</strong> system architecture, model evaluation, observability, AI governance, team coordination, stakeholder communication</p>
   </section>
 
   <section>
     <h2>Education, Publication &amp; Languages</h2>
-    <div class="role"><h3>MSc, Quantitative and Computational Biology — University of Trento</h3><span class="role-meta">2017–2019</span></div>
-    <div class="role"><h3>BSc, Biomolecular Sciences and Technology — University of Trento</h3><span class="role-meta">2014–2017</span></div>
-    <p><strong>Publication:</strong> Cuomo, A. S. E., Alvari, G., et al. “Optimizing expression quantitative trait locus mapping workflows for single-cell studies.” <em>Genome Biology</em>, 2021. doi.org/10.1186/s13059-021-02407-x.</p>
-    <p><strong>Languages:</strong> Italian — native · English — C1 · Spanish — B1.</p>
+    <div class="role"><h3><span class="role-main">MSc, Quantitative and Computational Biology</span> <span class="role-sep">—</span> <span class="role-sub">University of Trento</span> <span class="role-sep">·</span> 110/110 cum laude</h3><span class="role-meta">2017–2019</span></div>
+    <div class="role"><h3><span class="role-main">BSc, Biomolecular Sciences and Technology</span> <span class="role-sep">—</span> <span class="role-sub">University of Trento</span></h3><span class="role-meta">2014–2017</span></div>
+    <p><strong>Publication:</strong> Cuomo, A. S. E., Alvari, G., et al. “Optimizing expression quantitative trait locus mapping workflows for single-cell studies.” <em>Genome Biology</em>, 2021. <a href="https://doi.org/10.1186/s13059-021-02407-x">doi.org/10.1186/s13059-021-02407-x</a></p>
+    <p><strong>Languages:</strong> Italian (native) · English (C1) · Spanish (B1, intermediate) · German (basic)</p>
   </section>
 </main>
 
-<p class="footer">Last updated September 2026</p>
+<p class="footer">Last updated October 2026</p>
 </body>
 </html>
