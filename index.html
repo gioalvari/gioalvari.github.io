@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Giordano Alvari — Senior AI / ML Engineer | Resume &amp; Portfolio</title>
-<meta name="description" content="Senior AI / ML Engineer working on LLM systems, forecasting and applied machine learning. Based in Florence, available remotely across Europe.">
+<title>Giordano Alvari — AI / ML Engineer · LLM systems, ML evaluation, computational biology</title>
+<meta name="description" content="Senior AI / ML Engineer working on LLM systems, ML evaluation and computational biology. Based in Florence, available remotely across Europe.">
 <meta name="author" content="Giordano Alvari">
 <meta name="color-scheme" content="dark light">
 <meta name="theme-color" content="#090d14" media="(prefers-color-scheme: dark)">
@@ -12,8 +12,8 @@
 <link rel="canonical" href="https://gioalvari.github.io/">
 
 <meta property="og:type" content="profile">
-<meta property="og:title" content="Giordano Alvari — Senior AI / ML Engineer | Resume &amp; Portfolio">
-<meta property="og:description" content="LLM systems, forecasting and applied machine learning — built with careful evaluation and practical engineering.">
+<meta property="og:title" content="Giordano Alvari — AI / ML Engineer · LLM systems, ML evaluation, computational biology">
+<meta property="og:description" content="LLM systems, ML evaluation and computational biology — built with careful evaluation and practical engineering.">
 <meta property="og:url" content="https://gioalvari.github.io/">
 <meta property="og:image" content="https://gioalvari.github.io/og-2026-09.png">
 <meta property="og:image:width" content="1200">
@@ -38,7 +38,7 @@
       "@id": "https://gioalvari.github.io/#profile",
       "url": "https://gioalvari.github.io/",
       "name": "Giordano Alvari — Senior AI / ML Engineer | Resume & Portfolio",
-      "dateModified": "2026-09-07",
+      "dateModified": "2026-12-13",
       "mainEntity": { "@id": "https://gioalvari.github.io/#person" }
     },
     {
@@ -59,7 +59,7 @@
       "knowsLanguage": ["Italian (native)", "English (C1)", "Spanish (B1)"],
       "knowsAbout": [
         "LLM agents", "Retrieval-Augmented Generation", "Machine Learning Engineering",
-        "Time series forecasting", "Conformal prediction", "MLOps", "Python", "C++"
+        "Time series forecasting", "Conformal prediction", "MLOps", "Computational biology", "Single-cell genomics", "Python", "C++"
       ],
       "sameAs": [
         "https://www.linkedin.com/in/giordano-alvari-137b7b10a/",
@@ -81,292 +81,156 @@
 
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<div class="reading-progress" aria-hidden="true"></div>
 
-<header class="site-header">
-  <nav class="wrap" aria-label="Primary">
-    <a class="wordmark" href="#top" aria-label="Giordano Alvari — home">
-      <span class="wordmark-name">Giordano Alvari</span>
-      <span class="wordmark-edition">Resume &amp; technical portfolio</span>
-    </a>
-    <ul>
-      <li><a href="#practice">Practice</a></li>
-      <li><a href="#work">Work</a></li>
-      <li><a href="#projects">Projects</a></li>
-      <li><a href="#about">About</a></li>
-      <li><a href="#contact">Contact</a></li>
+<main id="main" class="page">
+  <header class="intro" id="top">
+    <div class="avatar" role="img" aria-label="Monogram GA, placeholder for a portrait">
+      <svg viewBox="0 0 120 120" aria-hidden="true" focusable="false">
+        <circle cx="60" cy="60" r="58" class="avatar-bg"/>
+        <text x="60" y="61" text-anchor="middle" dominant-baseline="central" class="avatar-text">GA</text>
+      </svg>
+    </div>
+    <div class="intro-copy">
+      <h1>Giordano Alvari</h1>
+      <p class="tagline">LLM systems <span aria-hidden="true">·</span> ML evaluation <span aria-hidden="true">·</span> Computational biology</p>
+    </div>
+  </header>
+
+  <section class="bio" aria-label="About">
+    <p>I'm a Senior AI / ML Engineer at Enel in Florence. I build production LLM systems and forecasting pipelines, and I care most about the evaluation that tells us whether they work.</p>
+    <p>I started in computational biology: an MSc in Quantitative and Computational Biology at the University of Trento, then single-cell eQTL work at DKFZ in Heidelberg. Outside work I bring the two together in open-source benchmarks that test machine learning on biological data and drug discovery tasks.</p>
+    <p class="buttons">
+      <a class="button" href="/cv/">CV</a>
+      <a class="button" href="https://github.com/gioalvari" rel="me">GitHub</a>
+      <a class="button" href="https://doi.org/10.1186/s13059-021-02407-x">Publication</a>
+    </p>
+  </section>
+
+  <section id="interests" aria-labelledby="interests-title">
+    <h2 id="interests-title">Research &amp; engineering interests</h2>
+    <ul class="pillars">
+      <li>
+        <svg class="glyph" viewBox="0 0 40 40" aria-hidden="true" focusable="false"><rect x="4" y="7" width="32" height="26" rx="4"/><path d="M12 15l6 5-6 5"/><path d="M22 26h7"/></svg>
+        <div>
+          <h3>LLM systems</h3>
+          <p>Tool-using agents, retrieval and local inference.</p>
+          <p class="pointers"><a href="#p-dwarfstar">dwarfstar-mini</a> · <a href="#p-radixforge">RadixForge</a></p>
+        </div>
+      </li>
+      <li>
+        <svg class="glyph" viewBox="0 0 40 40" aria-hidden="true" focusable="false"><path d="M6 5v29h29"/><path d="M12 28l7-10 6 4 8-12" class="soft"/><path d="M19 13v10M16 13h6M16 23h6"/><circle cx="19" cy="18" r="1.6" class="dot"/></svg>
+        <div>
+          <h3>Evaluation</h3>
+          <p>Strong baselines, calibrated uncertainty, honest cost.</p>
+          <p class="pointers"><a href="#p-scfmbench">sc-fm-bench</a> · <a href="#p-gridcast">GridCast</a></p>
+        </div>
+      </li>
+      <li>
+        <svg class="glyph" viewBox="0 0 40 40" aria-hidden="true" focusable="false"><path d="M12 4c0 10 16 12 16 32"/><path d="M28 4c0 10-16 12-16 32"/><path d="M15 12h10M13 20h14M15 28h10" class="soft"/></svg>
+        <div>
+          <h3>Computational biology</h3>
+          <p>Single-cell and perturbation data, eQTL mapping.</p>
+          <p class="pointers"><a href="#p-genomebiol">Genome Biology 2021</a> · <a href="#p-scfmbench">sc-fm-bench</a></p>
+        </div>
+      </li>
     </ul>
-  </nav>
-</header>
-
-<main id="main">
-  <section class="hero wrap" id="top">
-    <div class="hero-copy">
-      <p class="folio">Resume &amp; technical portfolio <span>/</span> Florence, Italy</p>
-      <h1><span class="hero-name">Giordano Alvari</span><br><em>Senior AI / ML Engineer</em></h1>
-      <p class="lead">
-        Senior AI / ML Engineer with 6+ years delivering production machine-learning systems.
-        I design and implement LLM applications, retrieval systems and forecasting pipelines,
-        covering backend services, evaluation, deployment, observability and data workflows.
-      </p>
-      <ul class="hero-links">
-        <li><a href="mailto:giordano.alvari@gmail.com">Email <span aria-hidden="true">↗</span></a></li>
-        <li><a href="https://www.linkedin.com/in/giordano-alvari-137b7b10a/" rel="me">LinkedIn <span aria-hidden="true">↗</span></a></li>
-        <li><a href="https://github.com/gioalvari" rel="me">GitHub <span aria-hidden="true">↗</span></a></li>
-        <li><a href="giordano-alvari-cv.pdf">CV <span aria-hidden="true">↓</span></a></li>
-      </ul>
-      <p class="margin-note">Currently working on applied LLM systems and forecasting at Enel.</p>
-    </div>
-
-    <aside class="resume-card" aria-labelledby="resume-title">
-      <span class="case-tab">Resume snapshot</span>
-      <div class="resume-heading">
-        <p class="kicker">Current role</p>
-        <h2 id="resume-title">Senior AI / ML Engineer</h2>
-        <p>Enel · Florence, Italy</p>
-      </div>
-      <dl>
-        <div><dt>Focus</dt><dd>LLM systems, RAG, forecasting</dd></div>
-        <div><dt>Engineering</dt><dd>Python, C++, APIs, AWS, Kubernetes</dd></div>
-        <div><dt>Experience</dt><dd>6+ years in production ML systems</dd></div>
-        <div><dt>Leadership</dt><dd>Technical delivery and small-team coordination</dd></div>
-        <div><dt>Languages</dt><dd>Italian native · English C1 · Spanish B1</dd></div>
-        <div><dt>Background</dt><dd>Computational biology</dd></div>
-      </dl>
-      <a class="resume-download" href="giordano-alvari-cv.pdf">Download one-page CV <span aria-hidden="true">↓</span></a>
-    </aside>
-
-    <div class="hero-footer" aria-hidden="true">
-      <span>Florence, Italy</span>
-      <span>Portfolio 2026.09 · Page 01</span>
-    </div>
   </section>
 
-  <section class="chapter wrap" id="practice">
-    <span class="anchor-alias" id="expertise" aria-hidden="true"></span>
-    <header class="chapter-header">
-      <span class="chapter-number">01</span>
-      <div>
-        <p class="kicker">Practice</p>
-        <h2>What I work on</h2>
-      </div>
-        <p>Three technical areas that often share the same delivery path.</p>
-    </header>
-
-    <div class="practice-grid">
-      <article class="practice-card">
-        <span class="practice-index">01 / Systems</span>
-        <h3>LLM agents and retrieval</h3>
-        <p>Tool-using agents, multi-agent orchestration, authorization-aware retrieval, Text2SQL and evaluation for operational workflows.</p>
-      </article>
-      <article class="practice-card">
-        <span class="practice-index">02 / Forecasts</span>
-        <h3>Forecasting and decisions</h3>
-        <p>Hierarchical forecasting, calibrated uncertainty, scenario simulation and the pipelines that make the outputs usable.</p>
-      </article>
-      <article class="practice-card">
-        <span class="practice-index">03 / Engineering</span>
-        <h3>Making systems usable</h3>
-        <p>Architecture, hands-on delivery, observability, governance and deployment on AWS and Kubernetes.</p>
-      </article>
-    </div>
+  <section id="experience" aria-labelledby="experience-title">
+    <h2 id="experience-title">Work</h2>
+    <ol class="timeline">
+      <li>
+        <p class="when">Jun 2023 – present</p>
+        <h3>Senior AI / ML Engineer · Enel</h3>
+        <p class="entry-meta">Florence</p>
+        <p>Technical ownership and delivery of LLM, retrieval and forecasting systems used in operational and planning workflows across Italy and Spain.</p>
+        <ul class="points">
+          <li><strong>Operational assistants.</strong> Tool-using systems that follow documented procedures, query monitoring and network interfaces, and write findings back to ticketing workflows.</li>
+          <li><strong>Forecasting.</strong> Hierarchical churn and disconnection models with conformal intervals and price-scenario simulation.</li>
+          <li><strong>Controlled retrieval.</strong> Authorization-aware RAG for audit documentation, with source citations and governed deployment.</li>
+        </ul>
+        <p class="role-note">Architecture, backend implementation, model evaluation, delivery, small-team coordination, and work with operational and executive stakeholders.</p>
+        <p class="stack">LangChain · LlamaIndex · AWS Bedrock · FastAPI · Kubernetes · PySpark</p>
+      </li>
+      <li>
+        <p class="when">Sep 2020 – Jun 2023</p>
+        <h3>Machine Learning Engineer · Enel</h3>
+        <p class="entry-meta">Rome</p>
+        <p>Predictive systems on distributed customer and energy data: churn and claim-prediction pipelines (ETL, features, training, serving), scenario forecasting, segmentation and cross-selling, edge-deployable anomaly detection for battery energy storage, and MLOps standards.</p>
+        <p class="stack">PySpark · XGBoost · CatBoost · MLflow · Airflow · AWS</p>
+      </li>
+      <li>
+        <p class="when">Sep 2019 – Sep 2020</p>
+        <h3>Computational Biologist · DKFZ</h3>
+        <p class="entry-meta">Heidelberg</p>
+        <p>Designed and benchmarked a reproducible single-cell eQTL mapping pipeline (linear mixed models, neural embeddings), with EMBL. It led to the <a href="#p-genomebiol">Genome Biology 2021 paper</a>.</p>
+      </li>
+    </ol>
+    <p class="more"><a href="/cv/">Details in the CV →</a></p>
   </section>
 
-  <section class="chapter wrap" id="work">
-    <header class="chapter-header">
-      <span class="chapter-number">02</span>
-      <div>
-        <p class="kicker">Professional work</p>
-        <h2>Selected engineering work</h2>
-      </div>
-      <p>Work at Enel, described without internal names or confidential details.</p>
-    </header>
+  <section id="projects" aria-labelledby="projects-title">
+    <h2 id="projects-title">Projects</h2>
+    <ol class="entries">
+      <li id="p-dwarfstar">
+        <h3><a href="https://github.com/gioalvari/dwarfstar-mini">dwarfstar-mini</a></h3>
+        <p class="entry-meta">C · Metal · Apple Silicon · open source</p>
+        <p>A small LLM inference engine for Apple Silicon in plain C and Objective-C with Metal shaders and no dependencies. It runs Qwen3, Qwen3-MoE and hybrid Gated DeltaNet models. On an M4 Pro, Qwen3.6-35B-A3B decodes at 55.4 tok/s (llama.cpp 55.6) and prefills at 522 tok/s vs 351.</p>
+      </li>
+      <li id="p-scfmbench">
+        <h3><a href="https://github.com/gioalvari/sc-fm-bench">sc-fm-bench</a></h3>
+        <p class="entry-meta">Perturb-seq · GEARS, scGPT · open source</p>
+        <p>A reproducible audit of perturbation-effect prediction on the Norman 2019 screen. A training-free additive baseline scored a Pearson Δ of 0.746 against 0.616 for GEARS, which took about 17 CPU hours per seed.</p>
+      </li>
+      <li id="p-radixforge">
+        <h3><a href="https://github.com/gioalvari/radixforge">RadixForge</a></h3>
+        <p class="entry-meta">C++ · llama.cpp · local inference · open source</p>
+        <p>Shares cached prompt prefixes across concurrent agents: 288 ms vs 1,857 ms time to first token for 8 agents.</p>
+      </li>
+      <li id="p-genomebiol">
+        <h3><a href="https://doi.org/10.1186/s13059-021-02407-x">Optimizing eQTL mapping workflows for single-cell studies</a></h3>
+        <p class="entry-meta">Genome Biology, 2021 · co-author · DKFZ / EMBL</p>
+        <p>My part at DKFZ: designing and benchmarking a reproducible single-cell eQTL mapping pipeline with linear mixed models and neural embeddings.</p>
+      </li>
+      <li id="p-gridcast">
+        <h3><a href="https://github.com/gioalvari/gridcast">GridCast</a></h3>
+        <p class="entry-meta">Probabilistic forecasting · PJM load and ERA5 weather · open source</p>
+        <p>A leakage-safe workbench for weekly probabilistic energy forecasts, with chronological validation, explicit baselines, conformal calibration and a versioned serving API.</p>
+      </li>
+    </ol>
+    <h3 class="also-title">Also</h3>
+    <ul class="also">
+      <li><a href="https://github.com/gioalvari/agent-memory-layer">Agent Memory Layer</a> <span>OpenAI-compatible proxy that gives agents persistent local memory, with llama.cpp embeddings and SQLite. <a href="notes/conformal-memory/">Read the note</a>.</span></li>
+      <li><a href="https://github.com/gioalvari/local-llm-bench">LocalLLM Bench</a> <span>Reproducible local-inference evaluation across quality, throughput and memory.</span></li>
+      <li id="p-targetagent"><a href="https://github.com/gioalvari/target-agent-eval">target-agent-eval</a> <span>Do data tools help LLM agents in target discovery? Accuracy, calibration and cost on Open Targets. In progress.</span></li>
+    </ul>
+    <p class="more"><a href="https://github.com/gioalvari">More on GitHub →</a></p>
+  </section>
 
-    <ol class="work-ledger">
-      <li class="work-entry role-entry">
-        <div class="work-date"><span>Jun 2023</span><small>Present</small></div>
-        <article>
-          <p class="kicker">Enel · Florence, Italy</p>
-          <h3>Senior AI / ML Engineer</h3>
-          <p class="role-summary">Technical ownership and delivery of LLM, retrieval and forecasting systems used in operational and planning workflows.</p>
-          <ul class="role-projects">
-            <li><strong>Operational assistants:</strong> tool-using systems that follow documented procedures, query monitoring and network interfaces, and write findings back to ticketing workflows.</li>
-            <li><strong>Forecasting:</strong> hierarchical churn and disconnection models with conformal intervals and price-scenario simulation.</li>
-            <li><strong>Controlled retrieval:</strong> authorization-aware RAG for audit documentation with source citations and governed deployment.</li>
-          </ul>
-          <p class="work-note">Responsibilities include architecture, backend implementation, model evaluation, technical delivery, small-team coordination and collaboration with operational and executive stakeholders.</p>
-        </article>
-        <aside aria-label="Technologies used as Senior AI / ML Engineer"><span>LangChain</span><span>LlamaIndex</span><span>AWS Bedrock</span><span>FastAPI</span><span>Kubernetes</span><span>PySpark</span></aside>
+  <section id="notes" aria-labelledby="notes-title">
+    <h2 id="notes-title">Notes</h2>
+    <ol class="entries">
+      <li>
+        <h3><a href="notes/conformal-memory/">Retrieved is not readable: calibrating an agent memory proxy</a></h3>
+        <p class="entry-meta"><time datetime="2026-09">September 2026</time></p>
+        <p>Conformal k for memory retrieval on 467 LongMemEval-S questions, and why a line-length default moved correct answers from 40% to 54%.</p>
       </li>
-      <li class="work-entry role-entry">
-        <div class="work-date"><span>Sep 2020</span><small>Jun 2023</small></div>
-        <article>
-          <p class="kicker">Enel · Rome, Italy</p>
-          <h3>Machine Learning Engineer</h3>
-          <p class="role-summary">End-to-end development of predictive systems on distributed customer and energy data.</p>
-          <ul class="role-projects">
-            <li>Built churn and claim-prediction pipelines, including ETL, feature engineering, training and serving.</li>
-            <li>Delivered scenario forecasting, customer segmentation and cross-selling models.</li>
-            <li>Developed edge-deployable anomaly detection for battery energy storage and contributed to MLOps standards.</li>
-          </ul>
-        </article>
-        <aside aria-label="Technologies used as Machine Learning Engineer"><span>PySpark</span><span>XGBoost</span><span>CatBoost</span><span>MLflow</span><span>Airflow</span><span>AWS</span></aside>
-      </li>
-      <li class="work-entry role-entry">
-        <div class="work-date"><span>Sep 2019</span><small>Sep 2020</small></div>
-        <article>
-          <p class="kicker">DKFZ · Heidelberg, Germany</p>
-          <h3>Computational Biologist</h3>
-          <p class="role-summary">Designed and benchmarked a reproducible single-cell eQTL mapping pipeline using linear mixed models and neural embeddings.</p>
-          <p class="work-note">The work contributed to a peer-reviewed publication in <em>Genome Biology</em>.</p>
-        </article>
-        <aside aria-label="Methods used as Computational Biologist"><span>Python</span><span>R</span><span>Linear mixed models</span><span>Single-cell data</span><span>EMBL collaboration</span></aside>
+      <li>
+        <h3><a href="notes/prefix-sharing/">My benchmark found four bugs in my inference server</a></h3>
+        <p class="entry-meta"><time datetime="2026-09">September 2026</time></p>
+        <p>Benchmarking RadixForge against llama-server with 8 agents sharing a system prompt: 288 ms vs 1,857 ms time to first token, and what it took to get an honest number.</p>
       </li>
     </ol>
   </section>
-
-  <section class="chapter wrap" id="projects">
-    <span class="anchor-alias" id="code" aria-hidden="true"></span>
-    <header class="chapter-header">
-      <span class="chapter-number">03</span>
-      <div>
-        <p class="kicker">Open-source work</p>
-        <h2>Projects and benchmarks</h2>
-      </div>
-      <p>Open-source implementations with their evaluation protocol and constraints.</p>
-    </header>
-
-    <div class="experiment-list">
-      <article class="experiment-sheet project-gridcast">
-        <a class="experiment-media" href="https://github.com/gioalvari/gridcast" aria-label="View GridCast on GitHub">
-          <picture>
-            <source media="(max-width: 46rem)" srcset="assets/projects/gridcast-mobile.svg">
-            <img src="assets/projects/gridcast.svg" width="1200" height="720" alt="Illustrative hourly demand forecast with a calibrated uncertainty band" loading="lazy" decoding="async">
-          </picture>
-        </a>
-        <div class="experiment-copy">
-          <p class="experiment-id">Project 01 / Forecasting</p>
-          <h3><a href="https://github.com/gioalvari/gridcast">GridCast <span aria-hidden="true">↗</span></a></h3>
-          <p class="experiment-lead">A leakage-safe workbench for probabilistic energy forecasting on public PJM load and ERA5 weather, with a production serving layer.</p>
-          <dl class="experiment-notes">
-            <div><dt>Scope</dt><dd>Weekly probabilistic load forecasts from public demand and weather data.</dd></div>
-            <div><dt>Implementation</dt><dd>Chronological validation, explicit baselines and conformal calibration.</dd></div>
-            <div><dt>Serving</dt><dd>Versioned forecast API with a seasonal-naive fallback, admission limits sized from load tests, and canary releases that roll back automatically.</dd></div>
-            <div><dt>Constraints</dt><dd>Foundation-model results are isolated where pretraining overlap cannot be ruled out. The AWS deployment is validated statically, not applied.</dd></div>
-          </dl>
-        </div>
-        <span class="sheet-tab">Project 01</span>
-      </article>
-
-      <article class="experiment-sheet experiment-reverse project-bench">
-        <a class="experiment-media" href="https://github.com/gioalvari/local-llm-bench" aria-label="View LocalLLM Bench on GitHub">
-          <picture>
-            <source media="(max-width: 46rem)" srcset="assets/projects/local-llm-bench-mobile.svg">
-            <img src="assets/projects/local-llm-bench.svg" width="1200" height="720" alt="Illustrative local language-model throughput curve and evaluation panels" loading="lazy" decoding="async">
-          </picture>
-        </a>
-        <div class="experiment-copy">
-          <p class="experiment-id">Project 02 / Local inference</p>
-          <h3><a href="https://github.com/gioalvari/local-llm-bench">LocalLLM Bench <span aria-hidden="true">↗</span></a></h3>
-          <p class="experiment-lead">A reproducible harness that evaluates local language models on quality, speed and memory together.</p>
-          <dl class="experiment-notes">
-            <div><dt>Scope</dt><dd>Compare local model configurations under a fixed hardware budget.</dd></div>
-            <div><dt>Implementation</dt><dd>Seeded load, binary fingerprints and run-level confidence intervals.</dd></div>
-            <div><dt>Constraints</dt><dd>Capacity results remain specific to the tested host and protocol.</dd></div>
-          </dl>
-        </div>
-        <span class="sheet-tab">Project 02</span>
-      </article>
-    </div>
-
-    <div class="project-pair">
-      <article class="project-small project-radix">
-        <a class="project-small-media" href="https://github.com/gioalvari/radixforge" aria-label="View RadixForge on GitHub">
-          <picture>
-            <source media="(max-width: 46rem)" srcset="assets/projects/radixforge-mobile.svg">
-            <img src="assets/projects/radixforge.svg" width="1200" height="720" alt="RadixForge architecture reusing a common prompt prefix across three agents" loading="lazy" decoding="async">
-          </picture>
-        </a>
-        <div><p class="experiment-id">Project 03 / C++</p><h3><a href="https://github.com/gioalvari/radixforge">RadixForge <span aria-hidden="true">↗</span></a></h3><p>Share cached prompt prefixes across concurrent agents through native llama.cpp APIs: 288 ms vs 1,857 ms time to first token for 8 agents. <a href="notes/prefix-sharing/">Benchmark write-up →</a></p></div>
-      </article>
-      <article class="project-small project-memory">
-        <a class="project-small-media" href="https://github.com/gioalvari/agent-memory-layer" aria-label="View Agent Memory Layer on GitHub">
-          <picture>
-            <source media="(max-width: 46rem)" srcset="assets/projects/agent-memory-mobile.svg">
-            <img src="assets/projects/agent-memory.svg" width="1200" height="720" alt="Agent Memory Layer proxy retrieving and injecting local memories" loading="lazy" decoding="async">
-          </picture>
-        </a>
-        <div><p class="experiment-id">Project 04 / C++17</p><h3><a href="https://github.com/gioalvari/agent-memory-layer">Agent Memory Layer <span aria-hidden="true">↗</span></a></h3><p>An OpenAI-compatible proxy for persistent local memory with SQLite retrieval, local embeddings and a conformally calibrated retrieval depth. <a href="notes/conformal-memory/">Calibration write-up →</a></p></div>
-      </article>
-    </div>
-
-    <p class="all-projects-link">Additional libraries and earlier research code are available across <a href="https://github.com/gioalvari">github.com/gioalvari</a> and <a href="https://github.com/Dhonveli">github.com/Dhonveli</a>.</p>
-  </section>
-
-  <section class="chapter wrap story" id="about">
-    <span class="anchor-alias" id="story" aria-hidden="true"></span>
-    <header class="chapter-header">
-      <span class="chapter-number">04</span>
-      <div><p class="kicker">Background</p><h2>Education &amp; research</h2></div>
-      <p>Formal training, research experience and the publication behind my approach to evaluation.</p>
-    </header>
-    <div class="story-layout">
-      <aside class="story-note" aria-label="Working principle">Experimental design still shapes how I evaluate models and production systems.</aside>
-      <div class="story-copy">
-        <p>I started in biology, not software. My master's was in quantitative and computational biology at the University of Trento, followed by research at DKFZ in Heidelberg and collaboration with EMBL on single-cell eQTL mapping.</p>
-        <p>That background still shapes how I work. In biology, the difference between an interesting result and a reliable one often comes down to how the test was set up.</p>
-        <p>I then moved into industry: applied machine learning on customer data, forecasting systems, and more recently LLM-based tools for operations. I live in Florence; Italian is my native language, I use English at C1 level and Spanish at B1 level.</p>
-      </div>
-    </div>
-    <div class="credentials-grid">
-      <section aria-labelledby="education-title">
-        <p class="kicker">Education</p>
-        <h3 id="education-title">University of Trento</h3>
-        <dl class="credential-list">
-          <div><dt>2017–2019</dt><dd><strong>MSc, Quantitative and Computational Biology</strong></dd></div>
-          <div><dt>2014–2017</dt><dd><strong>BSc, Biomolecular Sciences and Technology</strong></dd></div>
-        </dl>
-      </section>
-      <section aria-labelledby="publication-title">
-        <p class="kicker">Publication</p>
-        <h3 id="publication-title">Genome Biology, 2021</h3>
-        <p>Co-author, <a href="https://doi.org/10.1186/s13059-021-02407-x">“Optimizing expression quantitative trait locus mapping workflows for single-cell studies”</a>.</p>
-        <p class="credential-link"><a href="https://github.com/Dhonveli/eQTLlimix_container">limix eQTL container <span aria-hidden="true">↗</span></a></p>
-      </section>
-      <section aria-labelledby="languages-title">
-        <p class="kicker">Languages</p>
-        <h3 id="languages-title">Working languages</h3>
-        <dl class="language-list">
-          <div><dt>Italian</dt><dd>Native</dd></div>
-          <div><dt>English</dt><dd>C1</dd></div>
-          <div><dt>Spanish</dt><dd>B1</dd></div>
-        </dl>
-      </section>
-    </div>
-  </section>
-
-  <section class="contact-sheet" id="contact">
-    <div class="wrap contact-layout">
-      <div>
-        <p class="folio">Contact / Availability</p>
-        <h2>Technical roles and collaborations.</h2>
-      </div>
-      <div>
-        <p>I'm open to Senior and Lead AI/ML Engineering roles, including research-oriented teams — remote across Europe or hybrid in Florence.</p>
-        <ul>
-          <li><a href="mailto:giordano.alvari@gmail.com">giordano.alvari@gmail.com <span aria-hidden="true">↗</span></a></li>
-          <li><a href="https://www.linkedin.com/in/giordano-alvari-137b7b10a/">LinkedIn <span aria-hidden="true">↗</span></a></li>
-          <li><a href="https://github.com/gioalvari">GitHub <span aria-hidden="true">↗</span></a></li>
-          <li><a href="giordano-alvari-cv.pdf">CV — PDF <span aria-hidden="true">↓</span></a></li>
-        </ul>
-      </div>
-    </div>
-  </section>
 </main>
 
-<footer class="site-footer wrap">
-  <span>© <span id="year">2026</span> Giordano Alvari</span>
-  <span>Built by hand · No framework · Page 05</span>
+<footer class="site-footer">
+  <p>© <span id="year">2026</span> Giordano Alvari · Florence, Italy</p>
+  <ul>
+    <li><a href="https://www.linkedin.com/in/giordano-alvari-137b7b10a/" rel="me">LinkedIn</a></li>
+    <li><a href="https://github.com/gioalvari" rel="me">GitHub</a></li>
+    <li><a href="mailto:giordano.alvari@gmail.com">giordano.alvari@gmail.com</a></li>
+  </ul>
 </footer>
 </body>
 </html>
